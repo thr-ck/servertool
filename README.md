@@ -1,1 +1,1 @@
-z5N1MV
+graphql-tools-types-java
