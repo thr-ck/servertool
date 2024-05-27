@@ -1,1 +1,0 @@
-azuredeploy7
