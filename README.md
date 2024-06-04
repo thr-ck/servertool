@@ -1,2 +1,1 @@
-special-system
-Spring-Jenkins-example
+Have a nice day!
