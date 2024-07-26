@@ -1,2 +1,1 @@
-It is fun talking to you!
-my-news
+2023-11-01
