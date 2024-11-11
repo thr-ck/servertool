@@ -1,1 +1,1 @@
-Baekjoon
+Programmeringsparadigm
