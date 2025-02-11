@@ -1,4 +1,1 @@
-2028-10-04
-:nauseated_face:
-ALGERIA
-I had a great time!
+2027-10-12
