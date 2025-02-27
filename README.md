@@ -1,2 +1,1 @@
-xDgGVxjUAr
-I’ve enjoyed meeting you.
+obcs_inheritanceexample
