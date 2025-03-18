@@ -1,1 +1,1 @@
-2020_LABOUR
+It was nice meeting you!
