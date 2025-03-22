@@ -1,2 +1,0 @@
-ehhn9gFX
-tf_binding_scores
