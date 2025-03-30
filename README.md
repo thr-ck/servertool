@@ -1,1 +1,2 @@
 XYA1B
+automate-instALLATION-TOOL
