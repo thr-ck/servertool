@@ -1,1 +1,1 @@
-oKgXByR
+devc-core
