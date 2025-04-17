@@ -1,1 +1,0 @@
-dJANGO-BLOG-APp
