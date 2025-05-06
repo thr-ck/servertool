@@ -1,2 +1,0 @@
-WKuAvli
-tumt_unity_ai2D_B1040415_FISH
