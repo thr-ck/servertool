@@ -2,3 +2,4 @@
 aspnetcore_admin
 It was nice meeting you!
 :hankey:
+:sparkling_heart:
