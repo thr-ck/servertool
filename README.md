@@ -1,2 +1,0 @@
-pTXnq
-:orange_heart:
