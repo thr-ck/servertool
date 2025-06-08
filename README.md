@@ -1,2 +1,1 @@
-2015-10-05
-:fearful:
+It was nice talking to you!
