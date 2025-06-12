@@ -1,3 +1,1 @@
-Great interacting with you!
-:shit:
-:roll_eyes:
+B6G
