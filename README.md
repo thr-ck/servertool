@@ -1,2 +1,1 @@
-clash
-Glad to meet you.
+lptcR
