@@ -1,3 +1,1 @@
-rebot
-Have a nice day!
-corona-web
+How do you do?
