@@ -1,2 +1,1 @@
-bsV
-:star_struck:
+It’s a pleasure to meet you.
