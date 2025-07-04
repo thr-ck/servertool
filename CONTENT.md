@@ -1,2 +1,1 @@
-I’ve enjoyed meeting you.
-:sunglasses:
+I’m pleased to be able to interact with you.
