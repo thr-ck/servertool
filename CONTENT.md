@@ -1,2 +1,1 @@
-2018-05-25
-:relaxed:
+I had a great time!
