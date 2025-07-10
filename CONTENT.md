@@ -1,2 +1,1 @@
-I had a great time!
-:frowning_face:
+It’s been a pleasure meeting you.
