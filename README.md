@@ -1,1 +1,1 @@
-:right_anger_bubble:
+Thank you for interacting with me.
