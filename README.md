@@ -1,2 +1,1 @@
-dLW0UZ
-:upside_down_face:
+It was lovely meeting you!
