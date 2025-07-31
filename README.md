@@ -1,3 +1,1 @@
-YWsHOmu
-PEANUT
-:angry:
+RarelySimple.AvatarScriptLink
