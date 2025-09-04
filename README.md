@@ -1,2 +1,1 @@
-reacT_HOC
-:vomiting_face:
+ATqea8BDw
