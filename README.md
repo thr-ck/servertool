@@ -1,1 +1,2 @@
 Hackintosh-Predator-300
+CurveEditor_Library
