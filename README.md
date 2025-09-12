@@ -1,2 +1,1 @@
-256rPAK
-wdraktuell-bot-tg
+KPYg
